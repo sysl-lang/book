@@ -16,7 +16,7 @@
 \halftitle
 \maketitle
 \copyrightpage{Copyright © 2026 Edward A. Maxedon. All rights reserved.}
-\contents
+\tableofcontents
 
 \include{chapters/preface.texish}
 
